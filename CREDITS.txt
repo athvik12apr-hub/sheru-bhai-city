@@ -1,0 +1,2 @@
+Map data (c) OpenStreetMap contributors, ODbL: https://www.openstreetmap.org/copyright (via Geofabrik extract)
+three.js: MIT license.
